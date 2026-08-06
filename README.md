@@ -1,5 +1,5 @@
 # Project Title: 
-AI Powered Smart Study Planner
+AI Powered Smart Study Plann
 
 ## Problem Statement:
 Students often struggle to manage their study schedules effectively due to multiple subjects, varying deadlines, and inconsistent study habits. Traditional study plans are usually static and fail to adapt to individual learning needs and progress. This project aims to develop an AI-powered study planner that generates personalized study schedules, prioritizes tasks based on deadlines and difficulty levels, and helps students improve productivity and time management.
